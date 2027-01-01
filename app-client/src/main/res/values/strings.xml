@@ -1,0 +1,31 @@
+<resources>
+    <string name="app_name">FreelanceOS Client</string>
+
+    <!-- Client Job Dashboard -->
+    <string name="client_job_dashboard_title">Pekerjaan Saya (Klien)</string>
+    <string name="client_job_posting_content_description">Buat Lowongan</string>
+    <string name="client_job_applicant_count">Pelamar: %1$d orang</string>
+    <string name="client_job_empty_state">Belum ada pekerjaan yang tersedia.</string>
+    <string name="client_job_status_open">Terbuka</string>
+    <string name="client_job_status_in_progress">Sedang Berjalan</string>
+    <string name="client_job_status_completed">Selesai</string>
+    <string name="client_job_status_closed">Ditutup</string>
+    <string name="client_job_tab_active">Aktif</string>
+    <string name="client_job_tab_draft">Draft</string>
+    <string name="client_job_tab_completed">Selesai</string>
+    <string name="client_job_empty_active">Belum ada pekerjaan aktif.</string>
+    <string name="client_job_empty_draft">Belum ada draft lowongan.</string>
+    <string name="client_job_empty_completed">Belum ada pekerjaan selesai.</string>
+
+    <!-- Applicant List -->
+    <string name="applicant_list_title">Daftar Pelamar</string>
+    <string name="applicant_freelancer_fallback">Freelancer</string>
+    <string name="applicant_bid_summary">Tawaran: %1$s (%2$d hari)</string>
+    <string name="applicant_status_pending">Menunggu</string>
+    <string name="applicant_status_accepted">Diterima</string>
+    <string name="applicant_status_rejected">Ditolak</string>
+    <string name="applicant_action_reject">Tolak</string>
+    <string name="applicant_action_accept_hire">Terima &amp; Rekrut</string>
+    <string name="applicant_action_error">Gagal memperbarui status proposal.</string>
+    <string name="applicant_empty_state">Belum ada pelamar untuk lowongan ini.</string>
+</resources>

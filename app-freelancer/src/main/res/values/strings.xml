@@ -1,0 +1,125 @@
+<resources>
+    <string name="app_name">FreelanceOS Freelancer</string>
+
+    <!-- Job Filter Bottom Sheet -->
+    <string name="job_filter_title">Filter Lowongan</string>
+    <string name="job_filter_budget_all">Semua</string>
+    <string name="job_filter_budget_fixed">Fixed</string>
+    <string name="job_filter_budget_hourly">Hourly</string>
+    <string name="job_filter_budget_range">Rentang Budget</string>
+    <string name="job_filter_budget_range_value">%1$s - %2$s</string>
+    <string name="job_filter_currency_amount" formatted="false">Rp %1$s</string>
+    <string name="job_filter_skills_title">Skill yang Dibutuhkan</string>
+    <string name="job_filter_reset">Reset</string>
+    <string name="job_filter_apply">Terapkan Filter</string>
+    <string name="job_filter_skill_kotlin">Kotlin</string>
+    <string name="job_filter_skill_jetpack_compose">Jetpack Compose</string>
+    <string name="job_filter_skill_clean_architecture">Clean Architecture</string>
+    <string name="job_filter_skill_room">Room</string>
+    <string name="job_filter_skill_figma">Figma</string>
+    <string name="job_filter_skill_design_system">Design System</string>
+    <string name="job_filter_skill_material3">Material 3</string>
+    <string name="job_filter_skill_laravel">Laravel</string>
+    <string name="job_filter_skill_mysql">MySQL</string>
+    <string name="job_filter_skill_websocket">WebSocket</string>
+    <string name="job_filter_skill_rest_api">REST API</string>
+
+    <!-- Freelancer Adaptive Jobs Screen -->
+    <string name="freelancer_jobs_detail_placeholder_title">Detail Lowongan</string>
+    <string name="freelancer_jobs_detail_placeholder_message">Pilih salah satu lowongan di panel kiri untuk melihat detailnya.</string>
+
+    <!-- Freelancer Job Detail Screen -->
+    <string name="freelancer_job_detail_title">Detail Lowongan</string>
+    <string name="freelancer_job_detail_category_fallback">Kategori pekerjaan</string>
+    <string name="freelancer_job_detail_client_fallback">Client GigSync</string>
+
+    <string name="freelancer_job_detail_budget_label">Anggaran</string>
+    <string name="freelancer_job_detail_budget_amount">Rp %1$s</string>
+    <string name="freelancer_job_detail_budget_type">Tipe: %1$s</string>
+    <string name="freelancer_job_detail_budget_fixed">Fixed</string>
+    <string name="freelancer_job_detail_budget_hourly">Hourly</string>
+
+    <string name="freelancer_job_detail_description_title">Deskripsi Pekerjaan</string>
+    <string name="freelancer_job_detail_skills_title">Skill yang Dibutuhkan</string>
+    <string name="freelancer_job_detail_skills_empty">Belum ada skill yang dicantumkan</string>
+
+    <string name="freelancer_job_detail_information_title">Informasi Lowongan</string>
+    <string name="freelancer_job_detail_deadline">Deadline: %1$s</string>
+    <string name="freelancer_job_detail_status">Status: %1$s</string>
+    <string name="freelancer_job_detail_location">Lokasi: %1$s</string>
+    <string name="freelancer_job_detail_proposal_count">%1$d proposal masuk</string>
+
+    <string name="freelancer_job_detail_status_open">Terbuka</string>
+    <string name="freelancer_job_detail_status_in_progress">Sedang Berjalan</string>
+    <string name="freelancer_job_detail_status_completed">Selesai</string>
+    <string name="freelancer_job_detail_status_closed">Ditutup</string>
+
+    <string name="freelancer_job_detail_apply">Kirim Proposal</string>
+    <string name="freelancer_job_detail_already_applied">Proposal Sudah Dikirim</string>
+
+    <!-- Freelancer Job Feed -->
+    <string name="freelancer_job_feed_title">Jelajahi Lowongan</string>
+    <string name="freelancer_job_feed_search">Cari pekerjaan, skill...</string>
+    <string name="freelancer_job_feed_filter">Filter</string>
+    <string name="freelancer_job_feed_categories_title">Kategori pekerjaan</string>
+
+    <string name="freelancer_job_feed_category_all">Semua</string>
+    <string name="freelancer_job_feed_category_mobile">Mobile Development</string>
+    <string name="freelancer_job_feed_category_web">Web Development</string>
+    <string name="freelancer_job_feed_category_uiux">UI/UX Design</string>
+    <string name="freelancer_job_feed_category_ai">Machine Learning &amp; AI</string>
+    <string name="freelancer_job_feed_category_writing">Content &amp; Copywriting</string>
+
+    <string name="freelancer_job_feed_no_match">Tidak ada lowongan yang cocok.</string>
+    <string name="freelancer_job_feed_no_jobs">Belum ada lowongan tersedia.</string>
+    <string name="freelancer_job_feed_found_count">%1$d lowongan ditemukan</string>
+
+    <string name="freelancer_job_feed_category_fallback">Kategori</string>
+    <string name="freelancer_job_feed_budget_amount">Rp %1$s</string>
+    <string name="freelancer_job_feed_budget_fixed">Fixed</string>
+    <string name="freelancer_job_feed_budget_hourly">Hourly</string>
+    <string name="freelancer_job_feed_location_content_description">Lokasi</string>
+
+    <string name="freelancer_job_feed_status_open">Terbuka</string>
+    <string name="freelancer_job_feed_status_in_progress">Sedang Berjalan</string>
+    <string name="freelancer_job_feed_status_completed">Selesai</string>
+    <string name="freelancer_job_feed_status_closed">Ditutup</string>
+
+    <!-- My Proposals Screen -->
+    <string name="my_proposals_title">Proposal Saya</string>
+    <string name="my_proposals_tab_submitted">Terkirim</string>
+    <string name="my_proposals_tab_accepted">Diterima</string>
+    <string name="my_proposals_tab_rejected">Ditolak</string>
+    <string name="my_proposals_empty_submitted">Belum ada proposal terkirim.</string>
+    <string name="my_proposals_empty_accepted">Belum ada proposal yang diterima.</string>
+    <string name="my_proposals_empty_rejected">Belum ada proposal yang ditolak.</string>
+    <string name="my_proposals_job_fallback">Lowongan #%1$d</string>
+    <string name="my_proposals_status_pending">Menunggu</string>
+    <string name="my_proposals_status_accepted">Diterima</string>
+    <string name="my_proposals_status_rejected">Ditolak</string>
+    <string name="my_proposals_bid_amount">Penawaran: Rp %1$s</string>
+    <string name="my_proposals_estimated_duration">Estimasi pengerjaan: %1$d hari</string>
+    <string name="my_proposals_submitted_date">Tanggal pengajuan: %1$s</string>
+    <string name="my_proposals_view_detail">Lihat detail →</string>
+
+    <!-- Submit Proposal Screen -->
+    <string name="submit_proposal_title">Kirim Penawaran</string>
+    <string name="submit_proposal_heading">Tentukan Nilai Penawaran Anda</string>
+    <string name="submit_proposal_bid_amount_label">Jumlah Penawaran (Rp)</string>
+    <string name="submit_proposal_platform_fee_label">Potongan Platform (10%%):</string>
+    <string name="submit_proposal_net_income_label">Pendapatan Bersih:</string>
+    <string name="submit_proposal_currency_amount">Rp %1$s</string>
+    <string name="submit_proposal_estimated_days_label">Estimasi Pengerjaan (Hari)</string>
+    <string name="submit_proposal_cover_letter_label">Surat Lamaran / Cover Letter</string>
+    <string name="submit_proposal_portfolio_title">Portofolio</string>
+    <string name="submit_proposal_select_portfolio">Pilih File Portofolio</string>
+    <string name="submit_proposal_replace_portfolio">Ganti File</string>
+    <string name="submit_proposal_file_fallback">File portofolio</string>
+    <string name="submit_proposal_selected_file">File dipilih: %1$s</string>
+    <string name="submit_proposal_remove_file">Hapus File</string>
+    <string name="submit_proposal_validation_bid">Jumlah penawaran harus lebih dari Rp 0.</string>
+    <string name="submit_proposal_validation_days">Estimasi pengerjaan harus minimal 1 hari.</string>
+    <string name="submit_proposal_validation_cover_letter">Cover letter wajib diisi.</string>
+    <string name="submit_proposal_generic_error">Gagal mengirim proposal. Silakan coba lagi.</string>
+    <string name="submit_proposal_submit_button">Ajukan Proposal</string>
+</resources>
